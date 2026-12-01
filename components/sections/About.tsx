@@ -20,6 +20,22 @@ export default function About() {
             {about.paragraphs.map((p, i) => (
               <p key={i}>{p}</p>
             ))}
+            {(about.process || about.tools) && (
+              <dl className={styles.facts}>
+                {about.process && (
+                  <div>
+                    <dt>일하는 방식</dt>
+                    <dd>{about.process}</dd>
+                  </div>
+                )}
+                {about.tools && (
+                  <div>
+                    <dt>도구</dt>
+                    <dd>{about.tools.join(" · ")}</dd>
+                  </div>
+                )}
+              </dl>
+            )}
           </div>
         </div>
 

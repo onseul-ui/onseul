@@ -1,5 +1,5 @@
 import type { Block } from "@/content/types";
-import { Picture } from "../Media";
+import { Frame, Picture } from "../Media";
 import Zoomable from "./Zoomable";
 import styles from "./Detail.module.css";
 
@@ -51,7 +51,7 @@ export default function Blocks({ blocks }: { blocks: Block[] }) {
                 <div className={styles.gallery} style={{ ["--cols" as string]: b.columns ?? 2 }}>
                   {b.images.map((img, j) => (
                     <Zoomable key={j} label={img.alt}>
-                      <Picture image={img} aspect="4 / 3" />
+                      <Frame image={img} aspect="4 / 3" size="lg" />
                     </Zoomable>
                   ))}
                 </div>
@@ -61,14 +61,14 @@ export default function Blocks({ blocks }: { blocks: Block[] }) {
           case "compare":
             return (
               <figure key={i} className={styles.figure}>
-                <div className={styles.compare}>
+                <div className={`${styles.compare} ${b.stack ? styles.stack : ""}`}>
                   {[b.before, b.after].map((img, j) => (
                     <div key={j}>
                       <p className={`${styles.compareLabel} ${j === 1 ? styles.after : ""}`}>
                         {img.label ?? (j === 0 ? "Before" : "After")}
                       </p>
                       <Zoomable label={img.alt}>
-                        <Picture image={img} aspect="4 / 3" />
+                        <Frame image={img} aspect={b.aspect ?? "4 / 3"} size="lg" />
                       </Zoomable>
                     </div>
                   ))}

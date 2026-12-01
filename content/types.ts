@@ -9,6 +9,10 @@ export type ImageAsset = {
   alt: string;
   /** src가 없을 때 자리 표시 이미지에 보일 문구 */
   placeholder?: string;
+  /** src 대신 크게 보여줄 대표 문구 (예: 핵심 수치). '이미지 준비 중' 표시 없이 타이포 커버로 표시 */
+  display?: string;
+  /** 사진 자르기 기준 (CSS object-position) */
+  position?: string;
 };
 
 export type Profile = {
@@ -33,6 +37,8 @@ export type Expertise = {
 export type About = {
   paragraphs: string[];
   careerSummary: string; // 경력 요약 한 줄
+  process?: string; // 일하는 방식 한 줄
+  tools?: string[];
   expertise: Expertise[];
 };
 
@@ -68,6 +74,9 @@ export type Block =
       before: ImageAsset & { label?: string };
       after: ImageAsset & { label?: string };
       caption?: string;
+      /** 가로로 긴 이미지는 위아래로 쌓아 크게 표시 */
+      stack?: boolean;
+      aspect?: string;
     }
   | { type: "table"; headers: string[]; rows: string[][]; caption?: string }
   | {
@@ -84,6 +93,7 @@ export type Block =
 
 export type ProjectMeta = {
   period?: string;
+  status?: string;
   organization?: string;
   role?: string;
   contribution?: string;
@@ -110,4 +120,21 @@ export type Project = {
   meta?: ProjectMeta;
   cover?: ImageAsset;
   blocks?: Block[];
+};
+
+/* ---------- 아카이브 (상세 페이지 없는 짧은 목록) ---------- */
+
+export type ArchiveItem = {
+  title: string;
+  summary: string;
+  /** 오픈 외 상태만 표기 (예: 설계, 기획안, 진행 중) */
+  status?: string;
+  /** 관련 상세 프로젝트 slug */
+  link?: string;
+};
+
+export type ArchiveGroup = {
+  id: string;
+  title: string;
+  items: ArchiveItem[];
 };

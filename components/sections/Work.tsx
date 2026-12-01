@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { featuredProjects, moreProjects } from "@/content/projects";
 import ProjectCard from "../ProjectCard";
+import Archive from "./Archive";
 import styles from "./Work.module.css";
 
 /** WORK — Selected Work(1번 풀폭 + 나머지 2열) + More Work(컴팩트 목록) */
@@ -33,7 +34,7 @@ export default function Work() {
           <div className={styles.more}>
             <div className={styles.moreHead}>
               <h3 className={styles.moreTitle}>More Work</h3>
-              <p className="section-aside">추가 프로젝트 {moreProjects.length}</p>
+              <p className="section-aside">추가 경험 {moreProjects.length}</p>
             </div>
             <ul className={styles.list}>
               {moreProjects.map((p) => {
@@ -62,6 +63,8 @@ export default function Work() {
             </ul>
           </div>
         )}
+
+        <Archive />
       </div>
     </section>
   );

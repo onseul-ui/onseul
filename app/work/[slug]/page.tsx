@@ -40,6 +40,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
   const m = project.meta ?? {};
   const metaRows = [
     { label: "기간", value: m.period },
+    { label: "상태", value: m.status },
     { label: "소속", value: m.organization },
     { label: "역할", value: m.role },
     { label: "기여도", value: m.contribution },

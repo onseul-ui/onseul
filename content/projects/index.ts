@@ -1,13 +1,28 @@
 import type { Project } from "../types";
-import { project01 } from "./project-01";
-import { project02 } from "./project-02";
-import { project03 } from "./project-03";
-import { project04 } from "./project-04";
-import { project05 } from "./project-05";
-import { project06 } from "./project-06";
+import { productInfoQuality } from "./product-info-quality";
+import { categoryStructure } from "./category-structure";
+import { adminSystem } from "./admin-system";
+import { unitPrice } from "./unit-price";
+import { externalMallFulfillment } from "./external-mall-fulfillment";
+import { parcelDeliveryPolicy } from "./parcel-delivery-policy";
+import { bakeryPriceAdjustment } from "./bakery-price-adjustment";
+import { preListingQualityCheck } from "./pre-listing-quality-check";
+import { detailPageGuideline } from "./detail-page-guideline";
+import { productNamingStandard } from "./product-naming-standard";
 
 /** 새 프로젝트는 파일을 추가한 뒤 이 배열에 넣으면 됩니다. */
-const all: Project[] = [project01, project02, project03, project04, project05, project06];
+const all: Project[] = [
+  productInfoQuality,
+  categoryStructure,
+  adminSystem,
+  unitPrice,
+  externalMallFulfillment,
+  parcelDeliveryPolicy,
+  bakeryPriceAdjustment,
+  preListingQualityCheck,
+  detailPageGuideline,
+  productNamingStandard,
+];
 
 export const projects: Project[] = all
   .filter((p) => p.visible)

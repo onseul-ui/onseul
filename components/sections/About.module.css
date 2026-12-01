@@ -76,3 +76,28 @@
     grid-template-columns: 5fr 7fr;
   }
 }
+
+.facts {
+  margin: 10px 0 0;
+  display: grid;
+  gap: 8px;
+  font-size: 15px;
+}
+.facts div {
+  display: grid;
+  grid-template-columns: 84px 1fr;
+  gap: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.facts dt {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-3);
+  padding-top: 1px;
+}
+.facts dd {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 500;
+}

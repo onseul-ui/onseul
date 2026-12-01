@@ -16,7 +16,11 @@ export function Frame({
 }) {
   return (
     <div className={`${styles.frame} ${styles[size]}`} style={{ aspectRatio: aspect }}>
-      {image.src ? (
+      {image.display && !image.src ? (
+        <p className={styles.display} role="img" aria-label={image.alt}>
+          {image.display}
+        </p>
+      ) : image.src ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img
           className={styles.frameImg}
@@ -69,7 +73,7 @@ export function Avatar({ image, size = 132 }: { image: ImageAsset; size?: number
     <div className={styles.avatar} style={{ width: size, height: size }}>
       {image.src ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={asset(image.src)} alt={image.alt} />
+        <img src={asset(image.src)} alt={image.alt} style={{ objectPosition: image.position }} />
       ) : (
         <span role="img" aria-label={`${image.alt} (준비 중)`}>
           {image.placeholder ?? "PHOTO"}

@@ -104,3 +104,18 @@
   height: 100%;
   object-fit: cover;
 }
+
+.display {
+  margin: 0;
+  padding: 0 10%;
+  text-align: center;
+  font-size: clamp(28px, 4.4vw, 56px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  color: var(--sky-800);
+  transition: transform 0.6s var(--ease);
+}
+.sm .display {
+  font-size: clamp(22px, 2.6vw, 30px);
+}

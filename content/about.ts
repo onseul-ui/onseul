@@ -1,36 +1,40 @@
 import type { About } from "./types";
 
-// [임시 데이터] PPT 반영 시 실제 정보로 교체합니다.
+// 출처: 이력서 소개·핵심역량, PPT 2번 슬라이드(수행 방식·도구)
 export const about: About = {
+  careerSummary: "온라인 MD로 시작해 서비스기획까지 — B2B 식자재 커머스 오늘고PLUS",
   paragraphs: [
-    "소개 문단 1이 들어갈 자리입니다. 지금까지의 커리어 맥락과 일하는 방식을 3~4줄로 설명합니다. (임시 문구)",
-    "소개 문단 2가 들어갈 자리입니다. 앞으로 확장하려는 역할과 그 이유를 설명합니다. (임시 문구)",
+    "B2B 카페·베이커리 식자재 플랫폼에서 온라인 MD로 시작해, 서비스기획자 없이 외부 개발사와 일하며 UX/UI 기획·서비스 정책·운영 어드민까지 맡았습니다.",
+    "판가와 마진을 다루며 고객이 어디서 구매를 멈추는지 봤고, 그 문제를 상품 정보와 가격뿐 아니라 가입·결제·재고·카테고리 구조를 바꿔서 풀었습니다.",
   ],
-  careerSummary: "경력 요약 한 줄 입력 예정 (예: 직무 · 연차 · 주요 분야)",
+  process: "요구사항 정의 → 정책·화면 설계 → 개발 협의 → QA·운영",
+  tools: ["Figma", "SQL", "GA4", "Excel", "Notion", "사방넷"],
   expertise: [
     {
-      id: "exp-01",
-      title: "역량 01 입력 예정",
-      description: "역량 설명 1~2문장이 들어갈 자리입니다. 관련 프로젝트로 근거를 연결합니다.",
-      relatedProjects: ["project-01", "project-04"],
+      id: "exp-price",
+      title: "카테고리 성장 · 가격 전략",
+      description:
+        "경쟁 상품 규격·입수·가격과 공급가·VAT·쿠폰을 반영한 판가 재설정, 요일별 데이터 기반 프로모션.",
+      relatedProjects: ["bakery-price-adjustment"],
     },
     {
-      id: "exp-02",
-      title: "역량 02 입력 예정",
-      description: "역량 설명 1~2문장이 들어갈 자리입니다. 관련 프로젝트로 근거를 연결합니다.",
-      relatedProjects: ["project-02"],
+      id: "exp-journey",
+      title: "고객 여정 개선",
+      description: "회원가입·첫 구매 여정 재설계, 챗봇·FAQ·정책 안내, GA4 이벤트 정의.",
+      relatedProjects: ["parcel-delivery-policy"],
     },
     {
-      id: "exp-03",
-      title: "역량 03 입력 예정",
-      description: "역량 설명 1~2문장이 들어갈 자리입니다. 관련 프로젝트로 근거를 연결합니다.",
-      relatedProjects: ["project-03", "project-05"],
+      id: "exp-policy",
+      title: "서비스 정책 · 어드민 기획",
+      description:
+        "카드결제·쿠폰·재고 초과 주문 방지·품절·운영 어드민. 일부 기능은 그룹 프랜차이즈 서비스로 이식.",
+      relatedProjects: ["admin-system", "external-mall-fulfillment"],
     },
     {
-      id: "exp-04",
-      title: "역량 04 입력 예정",
-      description: "역량 설명 1~2문장이 들어갈 자리입니다. 관련 프로젝트로 근거를 연결합니다.",
-      relatedProjects: ["project-01"],
+      id: "exp-data",
+      title: "상품 데이터 구조화",
+      description: "기준·가상 카테고리 구조, 규격·단위당 단가, 상세페이지 자동화(5분에 20개 이상).",
+      relatedProjects: ["category-structure", "unit-price", "product-info-quality"],
     },
   ],
 };

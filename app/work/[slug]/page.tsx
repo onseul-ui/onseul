@@ -76,7 +76,8 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
         </header>
 
         <div className={styles.layout}>
-          <Toc items={toc} />
+          {/* 목차가 없어도 왼쪽 칸을 유지해 본문이 좁은 목차 칸으로 들어가지 않도록 함 */}
+          {toc.length >= 2 ? <Toc items={toc} /> : <div aria-hidden="true" />}
           <Blocks blocks={blocks} />
         </div>
 

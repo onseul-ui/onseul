@@ -1,6 +1,6 @@
 import type { Project } from "../types";
 
-// 출처: PPT 30번 슬라이드(최신 승인 수치), 아카이브 A-36, 이력서 프로젝트 01
+// 출처: PPT 30번 슬라이드, 아카이브 A-36, 이력서 프로젝트 01 (증감률은 사용자 확인에 따라 이력서 값 사용)
 export const bakeryPriceAdjustment: Project = {
   id: "a02",
   slug: "bakery-price-adjustment",
@@ -32,11 +32,11 @@ export const bakeryPriceAdjustment: Project = {
     {
       type: "stats",
       items: [
-        { value: "+27.8%", label: "구매 점포 수 180곳 → 230곳" },
+        { value: "+27.9%", label: "구매 점포 수 180곳 → 230곳" },
         { value: "+34.9%", label: "판매수량 1,231개 → 1,661개" },
-        { value: "+10.3%", label: "매출 1,798만 원 → 1,984만 원" },
+        { value: "+10.4%", label: "매출 1,798만 원 → 1,984만 원" },
       ],
-      caption: "2026년 4~7월 월평균과 8~10월 월평균의 표시값 기준 증감률입니다. 가격 조정 전후의 관측 결과이며, 가격 변경만의 효과로 단정하지 않습니다.",
+      caption: "2026년 4~7월 월평균 대비 8~10월 월평균 증감률입니다. 표시한 월평균은 반올림 값이라 증감률과 소수점 차이가 있을 수 있습니다. 가격 조정 전후의 관측 결과이며, 가격 변경만의 효과로 단정하지 않습니다.",
     },
     {
       type: "chart",

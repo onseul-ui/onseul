@@ -1,6 +1,6 @@
 import type { Project } from "../types";
 
-// 출처: PPT 6–12번 슬라이드 (발표자 노트의 범위 단서 반영)
+// 출처: PPT 6–12번 슬라이드 (발표자 노트의 범위 단서 반영), 상품 수·대분류는 아카이브 A-33 최신값 (사용자 확인)
 const img = (f: string) => `/images/projects/category-structure/${f}`;
 
 export const categoryStructure: Project = {
@@ -55,10 +55,10 @@ export const categoryStructure: Project = {
       ],
       caption: "동일 상품 원본을 유지하면서 여러 탐색 경로에 진열",
     },
-    { type: "subheading", text: "4,829개 SKU의 기준 분류와 추가 진열 경로 검토" },
+    { type: "subheading", text: "4,688개 상품의 기준 분류와 추가 진열 경로 검토" },
     {
       type: "paragraph",
-      text: "상품 속성과 구매 목적을 구분해 기준 소속과 가상 진열 경로를 상품별로 검토하고, 모호한 분류의 판단 기준을 정리했습니다.",
+      text: "고객이 찾는 방식대로 대분류를 9개에서 약 19개로 재설계하고, 4,688개 상품의 기준 소속과 가상 진열 경로를 상품별로 검토했습니다. 상품 속성과 구매 목적을 구분해 모호한 분류의 판단 기준을 정리했습니다.",
     },
     {
       type: "process",

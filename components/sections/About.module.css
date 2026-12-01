@@ -1,0 +1,78 @@
+.intro {
+  display: grid;
+  gap: 20px 64px;
+}
+.summary {
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.45;
+}
+.paragraphs {
+  display: grid;
+  gap: 14px;
+  color: var(--ink-2);
+  font-size: 17px;
+}
+.subTitle {
+  margin: clamp(48px, 7vw, 80px) 0 20px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--ink-3);
+}
+.grid {
+  list-style: none;
+  display: grid;
+  gap: 16px;
+}
+.card {
+  background: var(--sky-50);
+  border: 1px solid var(--sky-100);
+  border-radius: var(--radius);
+  padding: 28px 26px 26px;
+  display: flex;
+  flex-direction: column;
+}
+.num {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--sky-800);
+  letter-spacing: 0.04em;
+}
+.cardTitle {
+  margin-top: 14px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+}
+.cardDesc {
+  margin-top: 8px;
+  color: var(--ink-2);
+  font-size: 15px;
+  flex: 1;
+}
+.related {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--sky-200);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 14px;
+}
+.related > span:first-child {
+  color: var(--ink-3);
+  margin-right: 4px;
+}
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .intro {
+    grid-template-columns: 5fr 7fr;
+  }
+}

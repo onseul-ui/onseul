@@ -1,0 +1,82 @@
+.grid {
+  display: grid;
+  gap: 48px 24px;
+  margin-top: 48px;
+}
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.more {
+  margin-top: clamp(72px, 9vw, 112px);
+}
+.moreHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--ink);
+}
+.moreTitle {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+.list {
+  list-style: none;
+}
+.row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "tag arrow"
+    "name arrow"
+    "summary arrow";
+  gap: 4px 16px;
+  align-items: center;
+  padding: 20px 4px;
+  border-bottom: 1px solid var(--line);
+  text-decoration: none;
+  transition: background 0.2s, padding 0.3s var(--ease);
+}
+.tag {
+  grid-area: tag;
+  justify-self: start;
+}
+.name {
+  grid-area: name;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-top: 6px;
+}
+.summary {
+  grid-area: summary;
+  color: var(--ink-3);
+  font-size: 15px;
+}
+.arrow {
+  grid-area: arrow;
+  font-size: 20px;
+  transition: transform 0.3s var(--ease);
+}
+@media (min-width: 768px) {
+  .row {
+    grid-template-columns: 140px 220px 1fr 32px;
+    grid-template-areas: "tag name summary arrow";
+    padding: 22px 8px;
+  }
+  .name {
+    margin-top: 0;
+  }
+}
+@media (hover: hover) {
+  a.row:hover {
+    background: var(--sky-50);
+  }
+  a.row:hover .arrow {
+    transform: translateX(4px);
+  }
+}

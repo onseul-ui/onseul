@@ -25,7 +25,12 @@ export default function Archive() {
                 <li key={it.title} className={styles.item}>
                   <p className={styles.itemTitle}>
                     {it.title}
-                    {it.status && <span className={styles.status}>{it.status}</span>}
+                    {it.status && (
+                      <span className={styles.status}>
+                        <span className="sr-only">상태: </span>
+                        {it.status}
+                      </span>
+                    )}
                   </p>
                   <p className={styles.summary}>{it.summary}</p>
                   {it.link && (

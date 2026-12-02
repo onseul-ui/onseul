@@ -17,7 +17,7 @@ export const adminSystem: Project = {
   meta: {
     organization: "엠즈푸드시스템 · 오늘고PLUS",
     role: "서비스기획 (구현: 개발사)",
-    status: "2026.11.13 전사 배포",
+    status: "상품관리 어드민 2026.11.13 전사 배포",
   },
   cover: { src: img("admin-discount.png"), alt: "어드민 상품 할인 설정 팝업 (마스킹)" },
   blocks: [

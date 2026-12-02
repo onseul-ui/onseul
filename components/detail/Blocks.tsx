@@ -19,6 +19,12 @@ export default function Blocks({ blocks }: { blocks: Block[] }) {
             return (
               <h2 key={i} id={id} className={styles.h2}>
                 {b.text}
+                {b.status && (
+                  <span className={styles.h2Status}>
+                    <span className="sr-only">상태: </span>
+                    {b.status}
+                  </span>
+                )}
               </h2>
             );
           }

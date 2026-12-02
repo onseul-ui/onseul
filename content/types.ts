@@ -63,7 +63,7 @@ export type Contact = {
 
 export type Block =
   /** 본문 섹션 제목. 측면 목차에 표시됩니다. */
-  | { type: "heading"; text: string; id?: string }
+  | { type: "heading"; text: string; id?: string; /** 섹션별 진행 상태 (예: 배포 완료 · 2026.11.13) */ status?: string }
   | { type: "subheading"; text: string }
   | { type: "paragraph"; text: string }
   | { type: "list"; items: string[]; ordered?: boolean }
